@@ -3,6 +3,9 @@ import math
 
 points = []
 
+# PIXELS TO CM RATIO
+ratio = 10 / 137
+
 def draw_circle(event, x, y, flags, param):
     global points
     if event == cv2.EVENT_LBUTTONDOWN:
@@ -25,8 +28,12 @@ while True:
     if len(points) == 2:
         point1 = points[0]
         point2 = points[1]
-        distance = math.hypot(point2[0] - point1[0], point2[1] - point1[1])
-        cv2.putText(frame, fr"{int(distance)}", (point1[0], point1[1] - 10), cv2.FONT_HERSHEY_PLAIN, 2.5, (25, 15, 235), 2)
+        distance_px = math.hypot(point2[0] - point1[0], point2[1] - point1[1])
+
+        # distance to cm
+        distance_cm = distance_px * ratio
+
+        cv2.putText(frame, fr"{int(distance_cm)} cm", (point1[0], point1[1] - 10), cv2.FONT_HERSHEY_PLAIN, 2.5, (25, 15, 235), 2)
 
     cv2.imshow("Webcam", frame)
     key = cv2.waitKey(1)
