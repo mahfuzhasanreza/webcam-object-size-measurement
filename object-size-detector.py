@@ -6,7 +6,7 @@ reference_width_cm = 10
 reference_width_px = 137
 ratio = reference_width_cm / reference_width_px
 
-MIN_AREA = 100            # minimum contour area to filter noise (default: 500)
+MIN_AREA = 500            # minimum contour area to filter noise (default: 500)
 
 cap = cv2.VideoCapture(0)
 
