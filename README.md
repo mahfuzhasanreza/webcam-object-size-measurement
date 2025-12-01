@@ -87,6 +87,17 @@ pip install -r requirements.txt
 
 ---
 
+## Sample Output
+The following images demonstrate the output of both scripts:
+
+### Manual Measurement
+![Manual Measurement](/test-result/two-point-size-measure.png)
+
+### Automatic Object Detection
+![Automatic Detection](/test-result/object-size-measure.png)
+
+---
+
 ## Notes
 
 * The **pixel-to-cm ratio** must be calibrated using a reference object at the same distance as the target object.
