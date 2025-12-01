@@ -4,7 +4,9 @@ import math
 points = []
 
 # pixel to cm ratio
-ratio = 10 / 137
+reference_width_cm = 10
+reference_width_px = 137
+ratio = reference_width_cm / reference_width_px
 
 def draw_circle(event, x, y, flags, param):
     global points
