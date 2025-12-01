@@ -3,7 +3,7 @@ import math
 
 points = []
 
-# PIXELS TO CM RATIO
+# pixel to cm ratio
 ratio = 10 / 137
 
 def draw_circle(event, x, y, flags, param):
